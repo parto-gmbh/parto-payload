@@ -1,7 +1,8 @@
 {
-  "version": "0.57.2",
+  "version": "0.57.3",
   "notes": [
-    "Opening a file from outside Payload (double click or “Open with” in Windows) now first asks in which customer and environment (Test or PROD) it should be opened. It never lands silently in the customer you used last."
+    "Builder: every form tab has an × to remove that form from the file: move it to its own file, or delete it (Undo brings it back).",
+    "Export with several forms: “Only this form” now lists every form. Forms that still have errors are marked with their number of problems and a button that jumps straight to the first one. The red dot on a form tab now means errors; a form with warnings only gets an amber dot and can be exported."
   ],
-  "builtAt": "2026-12-16T07:47:46.106Z"
+  "builtAt": "2026-12-16T08:05:09.922Z"
 }
