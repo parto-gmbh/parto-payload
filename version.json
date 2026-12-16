@@ -1,8 +1,7 @@
 {
-  "version": "0.57.4",
+  "version": "0.58.0",
   "notes": [
-    "Builder: drag a form tab to the left or right (or use ‹ › on the open tab) to change the order of the forms in the file.",
-    "Each form header shows on the right when the form was created and by whom, and when it was last changed and by whom. Forms that came in with an imported file show “In file since” (Coupa's own creation date is not in the CSV)."
+    "Export: new format “Excel workbook (.xlsx)” next to CSV, JSON and XML. Same lines as the CSV (header language, single forms or each form as its own file), every value stored as text so leading zeros, long numbers and dates stay exactly as they are. Single tables get a frozen header line and a filter on every column; multi-header files keep the line type in column A with the header lines highlighted. Payload opens the file again; for the Coupa upload keep using the CSV."
   ],
-  "builtAt": "2026-12-16T08:29:50.430Z"
+  "builtAt": "2026-12-16T11:12:31.445Z"
 }
