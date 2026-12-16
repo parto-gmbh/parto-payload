@@ -1,8 +1,8 @@
 {
-  "version": "0.57.3",
+  "version": "0.57.4",
   "notes": [
-    "Builder: every form tab has an × to remove that form from the file: move it to its own file, or delete it (Undo brings it back).",
-    "Export with several forms: “Only this form” now lists every form. Forms that still have errors are marked with their number of problems and a button that jumps straight to the first one. The red dot on a form tab now means errors; a form with warnings only gets an amber dot and can be exported."
+    "Builder: drag a form tab to the left or right (or use ‹ › on the open tab) to change the order of the forms in the file.",
+    "Each form header shows on the right when the form was created and by whom, and when it was last changed and by whom. Forms that came in with an imported file show “In file since” (Coupa's own creation date is not in the CSV)."
   ],
-  "builtAt": "2026-12-16T08:05:09.922Z"
+  "builtAt": "2026-12-16T08:29:50.430Z"
 }
