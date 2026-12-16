@@ -1,7 +1,7 @@
 {
-  "version": "0.57.1",
+  "version": "0.57.2",
   "notes": [
-    "Cloud sync: the OneDrive folder you choose under Cloud sync › Connection settings now applies to all your devices; each device switches to it at its next sync and merges what it has into it (nothing is deleted). Fixes “Cannot read properties of undefined (reading 'body')” for items deleted on both sides."
+    "Opening a file from outside Payload (double click or “Open with” in Windows) now first asks in which customer and environment (Test or PROD) it should be opened. It never lands silently in the customer you used last."
   ],
-  "builtAt": "2026-12-14T11:45:37.731Z"
+  "builtAt": "2026-12-16T07:47:46.106Z"
 }
