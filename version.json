@@ -1,8 +1,8 @@
 {
-  "version": "0.61.2",
+  "version": "0.61.3",
   "notes": [
-    "Page texts no longer assume Coupa: Workspace, Import & check, Errors, Tables & rules, Integrations and API describe files, errors and systems in general; Coupa is named only where a feature is Coupa-only today.",
-    "“Coupa accepted it” is now “Import accepted”, “Add Coupa errors” is now “Add errors”."
+    "Errors reported back by a system are now called “System errors” (were “Coupa errors”), in badges, the Table column and the export lock.",
+    "Scope & boundaries is written for any target system; Coupa is named where a check covers Coupa only today."
   ],
-  "builtAt": "2026-12-17T13:50:47.167Z"
+  "builtAt": "2026-12-17T14:08:04.236Z"
 }
