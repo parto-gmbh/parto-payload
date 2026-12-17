@@ -1,9 +1,7 @@
 {
-  "version": "0.61.0",
+  "version": "0.61.1",
   "notes": [
-    "Left menu tidied up: 11 entries in 4 groups (Files, Integrations, Rules & errors, Settings) instead of 19, each with one line saying what it is for.",
-    "API (Filter & calls + Requests), Errors (Error console + Error knowledge) and Integrations (with Status dashboard) are one entry each, with tabs at the top of the page.",
-    "Customers, Cloud sync, Backup, Change history and Scope sit under Settings, which opens on a click and remembers it."
+    "Menu wording no longer tied to Coupa: “Coupa tables” is now “Tables & rules”, Errors and Mapping are described for any system and file."
   ],
-  "builtAt": "2026-12-17T10:11:45.407Z"
+  "builtAt": "2026-12-17T10:37:26.469Z"
 }
