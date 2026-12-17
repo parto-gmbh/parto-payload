@@ -1,7 +1,7 @@
 {
-  "version": "0.58.0",
+  "version": "0.59.0",
   "notes": [
-    "Export: new format “Excel workbook (.xlsx)” next to CSV, JSON and XML. Same lines as the CSV (header language, single forms or each form as its own file), every value stored as text so leading zeros, long numbers and dates stay exactly as they are. Single tables get a frozen header line and a filter on every column; multi-header files keep the line type in column A with the header lines highlighted. Payload opens the file again; for the Coupa upload keep using the CSV."
+    "Customers: when you add a customer, Payload asks which systems the customer has (Coupa, SAP Ariba, Ivalua, SAP, Oracle, Dynamics 365, middleware, HR, plus any other names). Interfaces › Add system and Projektdaten › Systeme then list the customer's systems first (the rest under “Show all systems”) and offer to add the missing ones with one click. A customer without Coupa gets no Coupa tables in file import, New file and Mapping, only own and learned tables. Existing customers: Customers › Edit to set their systems; until then nothing is filtered. New in the system catalog: SAP Ariba (cXML order, invoice, confirmation, ship notice)."
   ],
-  "builtAt": "2026-12-16T11:12:31.445Z"
+  "builtAt": "2026-12-17T09:55:41.949Z"
 }
