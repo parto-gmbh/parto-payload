@@ -1,7 +1,8 @@
 {
-  "version": "0.59.0",
+  "version": "0.60.0",
   "notes": [
-    "Customers: when you add a customer, Payload asks which systems the customer has (Coupa, SAP Ariba, Ivalua, SAP, Oracle, Dynamics 365, middleware, HR, plus any other names). Interfaces › Add system and Projektdaten › Systeme then list the customer's systems first (the rest under “Show all systems”) and offer to add the missing ones with one click. A customer without Coupa gets no Coupa tables in file import, New file and Mapping, only own and learned tables. Existing customers: Customers › Edit to set their systems; until then nothing is filtered. New in the system catalog: SAP Ariba (cXML order, invoice, confirmation, ship notice)."
+    "Integrations › Management summary: a new tab with the first page for IT managers. Left a few fields (what it is about, dates, scope, budget, who fixes errors per system, who is listed under responsibilities, open points marked “for management”), right a live preview. Numbers, systems and processes are filled in by the project itself. The same page is the first chapter of every documentation export and of the review page.",
+    "Before an approval request is sent, Payload lists what approvers still miss (must / should, from the Project data checks); one click jumps to the field. “Send anyway” always works, and the approver sees what is open in the summary."
   ],
-  "builtAt": "2026-12-17T09:55:41.949Z"
+  "builtAt": "2026-12-17T10:02:40.197Z"
 }
