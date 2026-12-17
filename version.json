@@ -1,8 +1,9 @@
 {
-  "version": "0.61.3",
+  "version": "0.62.0",
   "notes": [
-    "Errors reported back by a system are now called “System errors” (were “Coupa errors”), in badges, the Table column and the export lock.",
-    "Scope & boundaries is written for any target system; Coupa is named where a check covers Coupa only today."
+    "German and English: switch the language in the new user menu at the top right (Sprache / Language). Saved per device; your data, field names and Coupa column names are never translated.",
+    "Help in both languages, F1 opens it from anywhere; the user menu also has the tour, Cloud sync and Customers.",
+    "Help pages and the guided tour now follow the new left menu (Files, Integrations, Rules & errors, Settings)."
   ],
-  "builtAt": "2026-12-17T14:08:04.236Z"
+  "builtAt": "2026-12-17T14:32:01.373Z"
 }
