@@ -1,9 +1,7 @@
 {
-  "version": "0.62.0",
+  "version": "0.62.1",
   "notes": [
-    "German and English: switch the language in the new user menu at the top right (Sprache / Language). Saved per device; your data, field names and Coupa column names are never translated.",
-    "Help in both languages, F1 opens it from anywhere; the user menu also has the tour, Cloud sync and Customers.",
-    "Help pages and the guided tour now follow the new left menu (Files, Integrations, Rules & errors, Settings)."
+    "Cloud sync no longer hangs when one of its questions (for example “Delete from OneDrive too?” or “Which OneDrive folder holds your data?”) is closed by clicking outside it or by another dialog: that counts as Cancel, nothing is deleted, and sync carries on."
   ],
-  "builtAt": "2026-12-17T14:32:01.373Z"
+  "builtAt": "2026-12-18T08:47:12.235Z"
 }
