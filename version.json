@@ -1,7 +1,8 @@
 {
-  "version": "0.62.1",
+  "version": "0.62.2",
   "notes": [
-    "Cloud sync no longer hangs when one of its questions (for example “Delete from OneDrive too?” or “Which OneDrive folder holds your data?”) is closed by clicking outside it or by another dialog: that counts as Cancel, nothing is deleted, and sync carries on."
+    "Every group in the left menu (Files, Integrations, Rules & errors, Settings) folds on its own with a click on its name. A folded group still shows the entry you are on, and the app remembers what you folded.",
+    "The “Collapse menu” button is gone: a strip along the whole right edge of the menu, with an arrow in the middle, folds and opens it."
   ],
-  "builtAt": "2026-12-18T08:47:12.235Z"
+  "builtAt": "2026-12-18T09:42:19.340Z"
 }
