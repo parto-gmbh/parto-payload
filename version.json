@@ -1,7 +1,7 @@
 {
-  "version": "0.62.5",
+  "version": "0.62.6",
   "notes": [
-    "The Parto app switcher now sits at the top right, next to the user menu, as in every other Parto app."
+    "The Parto app switcher looks the same as in every other Parto app."
   ],
-  "builtAt": "2026-12-18T11:06:34.105Z"
+  "builtAt": "2026-12-18T12:26:08.217Z"
 }
