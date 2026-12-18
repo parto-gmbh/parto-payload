@@ -1,7 +1,7 @@
 {
-  "version": "0.62.4",
+  "version": "0.62.5",
   "notes": [
-    "Tidier top bar, the same for every licence: the Parto app switcher sits right next to the menu button, “New table” and “Import file” moved out of the bar (they stay on the Workspace page and under Import & check), and signing in or out of the Parto Konto is now in the user menu at the top right."
+    "The Parto app switcher now sits at the top right, next to the user menu, as in every other Parto app."
   ],
-  "builtAt": "2026-12-18T10:43:27.997Z"
+  "builtAt": "2026-12-18T11:06:34.105Z"
 }
