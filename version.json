@@ -1,8 +1,8 @@
 {
-  "version": "0.62.2",
+  "version": "0.62.3",
   "notes": [
-    "Every group in the left menu (Files, Integrations, Rules & errors, Settings) folds on its own with a click on its name. A folded group still shows the entry you are on, and the app remembers what you folded.",
-    "The “Collapse menu” button is gone: a strip along the whole right edge of the menu, with an arrow in the middle, folds and opens it."
+    "Sign in with your Parto Konto (top right) to see and open your other Parto apps. This sign-in is separate from the OneDrive sign-in for cloud sync and is kept only in this browser.",
+    "Security: the app only connects to Microsoft (sign-in, OneDrive), Coupa, the Parto Konto and the local relay, and runs no injected scripts. Review links open in a sealed page without network access. Colours, logos and fonts from synced workspaces and backups are checked, and people outside your company can no longer be invited to a partner workspace."
   ],
-  "builtAt": "2026-12-18T09:42:19.340Z"
+  "builtAt": "2026-12-18T10:26:43.394Z"
 }
